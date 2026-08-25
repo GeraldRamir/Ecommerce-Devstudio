@@ -39,6 +39,7 @@ export const PRODUCTS: Product[] = [
     price: 28,
     category: "Tees",
     image: "/images/product-tee.png",
+    description: "Everyday crewneck tee in premium cotton with a clean, relaxed fit.",
     colors: ["#efe6d6", "#d8d2c8", "#1a1a1a"],
     rating: 4.6,
   },

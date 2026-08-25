@@ -26,7 +26,7 @@ export function LookbookFilm() {
   }, []);
 
   return (
-    <div ref={containerRef} className="relative min-h-[460px] overflow-hidden lg:min-h-[580px]">
+    <div ref={containerRef} className="relative min-h-[360px] overflow-hidden sm:min-h-[420px] lg:min-h-[580px]">
       <motion.div
         className="absolute inset-0 will-change-transform"
         style={reduce ? undefined : { y: mediaY, scale: mediaScale }}
@@ -48,15 +48,15 @@ export function LookbookFilm() {
 
       <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-black/25 to-transparent" />
 
-      <div className="ff-lookbook-copy absolute inset-0 flex flex-col justify-end p-7 sm:p-10 lg:max-w-xl lg:justify-center lg:p-16">
+      <div className="ff-lookbook-copy absolute inset-0 flex flex-col justify-end p-5 sm:p-8 lg:max-w-xl lg:justify-center lg:p-16">
         <Reveal variant="fade-up" y={16} delay={0.05}>
-          <p className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/80">
+          <p className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-white/80 sm:text-[11px]">
             <Sparkles className="size-3.5 text-ff-orange" />
             Lookbook 08
           </p>
         </Reveal>
         <Reveal variant="blur-up" y={28} delay={0.12}>
-          <h2 className="mt-3 text-4xl font-extrabold tracking-tight text-white lg:text-6xl">
+          <h2 className="mt-3 text-[1.75rem] font-extrabold leading-[1.05] tracking-tight text-white sm:text-4xl lg:text-6xl">
             Crafted for comfort. Built to last.
           </h2>
         </Reveal>

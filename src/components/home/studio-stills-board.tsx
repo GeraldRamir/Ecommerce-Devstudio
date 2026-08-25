@@ -23,10 +23,10 @@ function buildLayout(products: Product[]): StillTile[] {
 }
 
 const layoutClass: Record<StillTile["layout"], string> = {
-  hero: "col-span-2 row-span-2 min-h-[280px] sm:min-h-[360px] lg:min-h-[420px]",
-  tall: "col-span-1 row-span-2 min-h-[280px] sm:min-h-[320px]",
-  wide: "col-span-2 min-h-[200px] sm:min-h-[220px]",
-  square: "col-span-1 min-h-[180px] sm:min-h-[200px]",
+  hero: "col-span-2 row-span-2 min-h-[220px] sm:min-h-[360px] lg:min-h-[420px]",
+  tall: "col-span-1 row-span-2 min-h-[220px] sm:min-h-[320px]",
+  wide: "col-span-2 min-h-[160px] sm:min-h-[220px]",
+  square: "col-span-1 min-h-[150px] sm:min-h-[200px]",
 };
 
 function StillCard({ tile, className }: { tile: StillTile; className: string }) {
@@ -85,14 +85,14 @@ export function StudioStillsBoard({ products }: { products: Product[] }) {
         <div className="mb-5 flex flex-col gap-4 border-b border-black/10 pb-5 sm:mb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="min-w-0">
             <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-ff-muted">On film</p>
-            <h2 className="mt-2 text-[1.75rem] font-extrabold leading-none tracking-tight text-ff-ink sm:text-[2.25rem] lg:text-[2.5rem]">
+            <h2 className="mt-2 text-[1.55rem] font-extrabold leading-none tracking-tight text-ff-ink sm:text-[2.25rem] lg:text-[2.5rem]">
               Studio stills
             </h2>
             <p className="mt-3 max-w-xl text-[13px] leading-relaxed text-ff-muted sm:text-sm">
               A contact sheet from the Forge studio — every piece shot in washed neutrals, natural light and zero noise.
             </p>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ff-muted">@fashionforge</p>
             <Link
               href="/lookbook"

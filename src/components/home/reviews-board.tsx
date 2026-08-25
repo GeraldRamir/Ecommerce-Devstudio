@@ -91,7 +91,7 @@ function Stars({ count }: { count: number }) {
 
 function ReviewCard({ review }: { review: Review }) {
   return (
-    <figure className="ff-hover-review group relative w-[min(88vw,420px)] shrink-0 border border-black/10 bg-white sm:w-[400px]">
+    <figure className="ff-hover-review group relative w-[min(92vw,420px)] shrink-0 border border-black/10 bg-white sm:w-[400px]">
       <div className="grid grid-cols-[88px_1fr] gap-0 border-b border-black/8">
         <div className="relative aspect-square overflow-hidden bg-[#ececec]">
           <Image
@@ -140,28 +140,28 @@ function ReviewCard({ review }: { review: Review }) {
 
 export function ReviewsBoard() {
   return (
-    <section className="border-t border-black/10 px-5 py-10 sm:px-8 lg:px-12">
+    <section className="border-t border-black/10 px-4 py-10 sm:px-6 sm:py-12 lg:px-10">
       <Reveal variant="blur-up" y={28}>
         <div className="mb-6 flex flex-col gap-5 lg:mb-7 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-md">
             <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-ff-orange">Client reviews</p>
-            <h2 className="mt-2 text-[1.75rem] font-extrabold leading-tight tracking-tight text-ff-ink sm:text-3xl">
+            <h2 className="mt-2 text-[1.55rem] font-extrabold leading-tight tracking-tight text-ff-ink sm:text-3xl">
               Worn in the city. Reviewed after wear.
             </h2>
             <p className="mt-2 text-[13px] leading-relaxed text-ff-muted">
               Real fit notes, fabric feedback and repeat purchases from the current drop.
             </p>
           </div>
-          <StaggerGroup className="grid grid-cols-3 border border-black/10 bg-white lg:min-w-[360px]" stagger={0.08}>
+          <StaggerGroup className="grid grid-cols-3 border border-black/10 bg-white sm:max-w-md lg:min-w-[360px] lg:max-w-none" stagger={0.08}>
             {[
               { label: "Rating", value: "4.9" },
               { label: "Verified", value: "2.4k" },
               { label: "Repurchase", value: "96%" },
             ].map((stat, index) => (
               <StaggerItem key={stat.label} variant="fade-up">
-                <div className={cn("px-4 py-3", index < 2 && "border-r border-black/10")}>
-                  <dt className="text-[9px] font-semibold uppercase tracking-[0.16em] text-ff-muted">{stat.label}</dt>
-                  <dd className="mt-1 text-xl font-extrabold text-ff-ink">{stat.value}</dd>
+                <div className={cn("px-2.5 py-2.5 sm:px-4 sm:py-3", index < 2 && "border-r border-black/10")}>
+                  <dt className="text-[8px] font-semibold uppercase tracking-[0.14em] text-ff-muted sm:text-[9px] sm:tracking-[0.16em]">{stat.label}</dt>
+                  <dd className="mt-1 text-lg font-extrabold text-ff-ink sm:text-xl">{stat.value}</dd>
                 </div>
               </StaggerItem>
             ))}

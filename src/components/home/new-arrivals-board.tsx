@@ -29,12 +29,12 @@ export function NewArrivalsBoard({
   return (
     <div>
       <Reveal variant="blur-up" y={24}>
-        <div className="mb-5 flex items-end justify-between gap-4 border-b border-black/10 pb-5 sm:mb-6">
+        <div className="mb-5 flex flex-col gap-4 border-b border-black/10 pb-5 sm:mb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="min-w-0">
             <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-ff-muted">
               Drop 01 · Spring capsule
             </p>
-            <h2 className="mt-2 text-[1.75rem] font-extrabold leading-none tracking-tight text-ff-ink sm:text-[2.25rem] lg:text-[2.5rem]">
+            <h2 className="mt-2 text-[1.55rem] font-extrabold leading-none tracking-tight text-ff-ink sm:text-[2.25rem] lg:text-[2.5rem]">
               New arrivals
             </h2>
             <p className="mt-3 max-w-xl text-[13px] leading-relaxed text-ff-muted sm:text-sm">
@@ -45,7 +45,7 @@ export function NewArrivalsBoard({
         </div>
       </Reveal>
 
-      <StaggerGroup className="grid grid-cols-2 gap-2 sm:gap-2.5 lg:grid-cols-4" stagger={0.08}>
+      <StaggerGroup className="grid grid-cols-2 gap-2 sm:gap-2.5 md:grid-cols-3 lg:grid-cols-4" stagger={0.08}>
         {products.map((product, index) => (
           <StaggerItem key={product.slug} variant="fade-up">
             <ProductCard product={product} priority={index < 2} />

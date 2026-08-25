@@ -16,8 +16,8 @@ export function PromoBanner() {
   return (
     <Reveal variant="blur-up" y={36}>
       <div className="overflow-hidden rounded-[1.75rem] sm:rounded-[2rem] lg:rounded-[2.25rem]">
-        <div className="grid min-h-[580px] grid-rows-[1fr_1.15fr] sm:min-h-[440px] sm:grid-cols-2 sm:grid-rows-1 lg:min-h-[480px]">
-          <div className="relative flex flex-col justify-center bg-[#FDF5EB] px-6 py-10 sm:px-10 lg:px-14 lg:py-12">
+        <div className="grid min-h-0 grid-rows-[auto_1fr] sm:min-h-[440px] sm:grid-cols-2 sm:grid-rows-1 lg:min-h-[480px]">
+          <div className="relative flex flex-col justify-center bg-[#FDF5EB] px-5 py-8 sm:px-10 sm:py-10 lg:px-14 lg:py-12">
             <motion.div
               initial={reduce ? false : { opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -44,7 +44,7 @@ export function PromoBanner() {
             </motion.p>
 
             <motion.h2
-              className="mt-3 max-w-[15ch] text-[1.9rem] font-extrabold leading-[1.08] tracking-tight text-[#003D29] sm:max-w-[16ch] sm:text-[2.25rem] lg:text-[2.75rem]"
+              className="mt-3 max-w-[15ch] text-[1.65rem] font-extrabold leading-[1.08] tracking-tight text-[#003D29] sm:max-w-[16ch] sm:text-[2.25rem] lg:text-[2.75rem]"
               initial={reduce ? false : { opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.5 }}
@@ -101,7 +101,7 @@ export function PromoBanner() {
           </div>
 
           <motion.div
-            className="relative overflow-hidden bg-[#FDF5EB]"
+            className="relative min-h-[280px] overflow-hidden bg-[#FDF5EB] sm:min-h-0"
             initial={reduce ? false : { opacity: 0, x: 24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.25 }}
@@ -110,9 +110,9 @@ export function PromoBanner() {
             <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_65%_85%,rgba(0,61,41,0.08),transparent_60%)]" />
             <div className="pointer-events-none absolute bottom-2 left-1/2 h-20 w-[80%] -translate-x-1/2 rounded-[100%] bg-[#003D29]/[0.08] blur-2xl" />
 
-            <div className="absolute inset-0 flex items-end justify-center overflow-visible sm:items-center sm:justify-end sm:pr-1">
+            <div className="absolute inset-0 flex items-end justify-center overflow-hidden sm:items-center sm:justify-end sm:pr-1">
               <motion.div
-                className="ff-promo-figure group relative h-[128%] w-[148%] max-w-none sm:-mr-2 sm:h-[132%] sm:w-[155%] lg:h-[138%] lg:w-[162%]"
+                className="ff-promo-figure group relative h-[115%] w-[120%] max-w-none sm:-mr-2 sm:h-[132%] sm:w-[155%] lg:h-[138%] lg:w-[162%]"
                 initial={reduce ? false : { opacity: 0, rotate: -2, y: 32 }}
                 whileInView={{ opacity: 1, rotate: -4, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
@@ -130,7 +130,7 @@ export function PromoBanner() {
               </motion.div>
             </div>
 
-            <div className="absolute right-5 top-5 hidden rounded-full border border-[#003D29]/12 bg-white/70 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#003D29] backdrop-blur-sm sm:block">
+            <div className="absolute right-4 top-4 rounded-full border border-[#003D29]/12 bg-white/70 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#003D29] backdrop-blur-sm sm:right-5 sm:top-5">
               Up to 50% off
             </div>
           </motion.div>

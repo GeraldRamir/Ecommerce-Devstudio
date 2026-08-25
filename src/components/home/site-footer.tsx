@@ -92,13 +92,13 @@ export function SiteFooter() {
 
   return (
     <footer className="border-t border-black/10 bg-[#ececec]">
-      <div className="mx-auto flex max-w-[1240px] flex-col gap-4 border-b border-black/10 px-5 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10">
+      <div className="mx-auto flex max-w-[1240px] flex-col gap-4 border-b border-black/10 px-4 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-6 sm:py-6 lg:px-10">
         <FooterLogo />
         <p className="text-[13px] font-medium text-ff-ink sm:text-sm">Crafted for comfort and built to last</p>
       </div>
 
-      <div className="mx-auto max-w-[1240px] border-b border-black/10 px-5 py-10 sm:px-8 lg:px-10 lg:py-12">
-        <div className="grid gap-10 lg:grid-cols-[minmax(0,1.35fr)_repeat(4,minmax(0,1fr))_auto] lg:gap-8 xl:gap-12">
+      <div className="mx-auto max-w-[1240px] border-b border-black/10 px-4 py-8 sm:px-6 sm:py-10 lg:px-10 lg:py-12">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.35fr)_repeat(4,minmax(0,1fr))_auto] lg:gap-8 xl:gap-12">
           <div className="max-w-sm">
             <p className="text-[13px] font-semibold text-ff-ink">Fashion Forge Studio</p>
             <address className="mt-4 space-y-1 not-italic text-[13px] leading-relaxed text-ff-muted">
@@ -144,8 +144,8 @@ export function SiteFooter() {
         </div>
       </div>
 
-      <div className="mx-auto flex max-w-[1240px] flex-col items-center gap-6 px-5 py-6 sm:flex-row sm:justify-between sm:px-8 lg:px-10">
-        <p className="text-[12px] text-ff-muted sm:text-[13px]">
+      <div className="mx-auto flex max-w-[1240px] flex-col items-center gap-5 px-4 py-6 sm:flex-row sm:justify-between sm:gap-6 sm:px-6 lg:px-10">
+        <p className="text-center text-[12px] text-ff-muted sm:text-left sm:text-[13px]">
           © {year} – Fashion Forge
         </p>
 

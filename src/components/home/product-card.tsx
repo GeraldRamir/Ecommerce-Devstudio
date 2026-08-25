@@ -30,15 +30,15 @@ export function ProductCard({ product, priority = false }: { product: Product; p
           </span>
         </div>
 
-        <div className="ff-hover-product__info border-b border-black/10 py-3.5 sm:py-4">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-ff-muted sm:text-[11px]">
+        <div className="ff-hover-product__info border-b border-black/10 py-3 sm:py-3.5 lg:py-4">
+          <p className="text-[9px] font-semibold uppercase tracking-[0.16em] text-ff-muted sm:text-[10px] sm:tracking-[0.18em] lg:text-[11px]">
             {product.category}
           </p>
           <div className="mt-2 flex items-start justify-between gap-3">
-            <h3 className="min-w-0 text-[15px] font-semibold leading-tight tracking-tight text-ff-ink sm:text-base lg:text-[17px]">
+            <h3 className="min-w-0 text-[13px] font-semibold leading-tight tracking-tight text-ff-ink sm:text-[15px] lg:text-[17px]">
               {product.name}
             </h3>
-            <p className="shrink-0 text-[15px] font-medium tabular-nums tracking-tight text-ff-ink sm:text-base">
+            <p className="shrink-0 text-[13px] font-medium tabular-nums tracking-tight text-ff-ink sm:text-[15px] lg:text-base">
               {formatMoney(product.price)}
             </p>
           </div>

@@ -13,14 +13,14 @@ export default async function ShopPage({
 
   return (
     <main className="min-h-dvh bg-[#ececec]">
-      <header className="flex items-center justify-between px-5 py-6 sm:px-8 lg:px-12">
+      <header className="flex items-center justify-between px-4 py-5 sm:px-6 sm:py-6 lg:px-10">
         <Link href="/" className="text-sm font-semibold text-ff-ink">
           ← Fashion Forge
         </Link>
-        <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ff-muted">Shop</p>
+        <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-ff-muted sm:text-[11px]">Shop</p>
       </header>
-      <section className="px-5 pb-16 sm:px-8 lg:px-12">
-        <h1 className="text-4xl font-extrabold tracking-tight text-ff-ink">{cat || "All garments"}</h1>
+      <section className="px-4 pb-14 sm:px-6 sm:pb-16 lg:px-10">
+        <h1 className="text-[1.75rem] font-extrabold tracking-tight text-ff-ink sm:text-4xl">{cat || "All garments"}</h1>
         <p className="mt-2 max-w-lg text-sm text-ff-muted">
           {cat
             ? "Pieces from this collection in the current Urban Atelier drop."

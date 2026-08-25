@@ -19,6 +19,8 @@ const VALUES = [
 
 const TICKER = ["Urban Atelier", "Crafted for comfort", "Built to last", "Timeless essentials", "Drop 01", "Limited colours"];
 
+const SECTION = "px-4 py-10 sm:px-6 sm:py-12 lg:px-10 lg:py-14";
+
 export function HomeLanding() {
   const featured = PRODUCTS.slice(0, 4);
   const more = PRODUCTS.slice(4);
@@ -26,9 +28,9 @@ export function HomeLanding() {
   return (
     <div className="relative overflow-x-clip bg-[#ececec]">
       <div className="border-y border-black/10 bg-ff-ink text-white">
-        <Marquee className="py-3">
+        <Marquee className="py-2.5 sm:py-3">
           {TICKER.map((item) => (
-            <span key={item} className="mx-6 flex items-center gap-6 text-[11px] font-semibold uppercase tracking-[0.22em]">
+            <span key={item} className="mx-4 flex items-center gap-4 text-[10px] font-semibold uppercase tracking-[0.2em] sm:mx-6 sm:gap-6 sm:text-[11px] sm:tracking-[0.22em]">
               {item}
               <span className="size-1.5 rounded-full bg-ff-orange" />
             </span>
@@ -36,17 +38,17 @@ export function HomeLanding() {
         </Marquee>
       </div>
 
-      <section className="px-4 py-12 sm:px-6 lg:px-10 lg:py-14">
+      <section className={SECTION}>
         <CollectionsBoard />
       </section>
 
-      <section className="px-4 py-12 sm:px-6 lg:px-10 lg:py-14">
+      <section className={SECTION}>
         <NewArrivalsBoard products={featured} />
       </section>
 
-      <section className="px-5 py-12 sm:px-8 lg:px-12">
+      <section className={SECTION}>
         <Reveal variant="scale-up" y={40}>
-          <div className="relative overflow-hidden rounded-[2.2rem] bg-[#d7d7d7] shadow-[0_30px_80px_rgba(0,0,0,0.12)]">
+          <div className="relative overflow-hidden rounded-[1.25rem] bg-[#d7d7d7] shadow-[0_30px_80px_rgba(0,0,0,0.12)] sm:rounded-[1.75rem] lg:rounded-[2.2rem]">
             <LookbookFilm />
           </div>
         </Reveal>
@@ -55,20 +57,20 @@ export function HomeLanding() {
       <ReviewsBoard />
 
       {more.length > 0 && (
-        <section className="px-4 py-12 sm:px-6 lg:px-10 lg:py-14">
+        <section className={SECTION}>
           <MoreFromDropBoard products={more} />
         </section>
       )}
 
-      <section className="px-5 py-16 sm:px-8 lg:px-12">
-        <StaggerGroup className="grid gap-4 md:grid-cols-3" stagger={0.12}>
+      <section className={SECTION}>
+        <StaggerGroup className="grid gap-3 sm:gap-4 md:grid-cols-3" stagger={0.12}>
           {VALUES.map((value) => (
             <StaggerItem key={value.title} variant="fade-up">
-              <article className="ff-value-card group h-full rounded-[1.7rem] bg-white/70 p-7 ring-1 ring-black/5">
+              <article className="ff-value-card group h-full rounded-[1.35rem] bg-white/70 p-5 ring-1 ring-black/5 sm:rounded-[1.7rem] sm:p-7">
                 <p className="text-[11px] font-bold tracking-[0.2em] text-ff-orange">{value.index}</p>
                 <span className="ff-value-card__line mt-4 block h-1 w-8 bg-ff-orange" />
-                <h3 className="mt-5 text-2xl font-extrabold tracking-tight text-ff-ink">{value.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-ff-muted">{value.copy}</p>
+                <h3 className="mt-4 text-xl font-extrabold tracking-tight text-ff-ink sm:mt-5 sm:text-2xl">{value.title}</h3>
+                <p className="mt-2.5 text-[13px] leading-relaxed text-ff-muted sm:mt-3 sm:text-sm">{value.copy}</p>
               </article>
             </StaggerItem>
           ))}
@@ -77,7 +79,7 @@ export function HomeLanding() {
 
       <StudioStillsBoard products={[...PRODUCTS]} />
 
-      <section className="px-5 pb-20 sm:px-8 lg:px-12">
+      <section className="px-4 pb-14 pt-2 sm:px-6 sm:pb-20 lg:px-10">
         <PromoBanner />
       </section>
 

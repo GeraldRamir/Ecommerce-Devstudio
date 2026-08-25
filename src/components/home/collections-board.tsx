@@ -67,8 +67,8 @@ export function CollectionsBoard({ viewAllHref = "/collections" }: { viewAllHref
       </Reveal>
 
       <Reveal variant="blur-up" y={20} delay={0.05}>
-        <div className="relative mb-5 flex items-end justify-between gap-4 border-b border-black/10 pb-5 sm:mb-6">
-          <h2 className="text-[1.75rem] font-extrabold leading-none tracking-tight text-ff-ink sm:text-[2.25rem] lg:text-[2.5rem]">
+        <div className="relative mb-5 flex flex-col gap-4 border-b border-black/10 pb-5 sm:mb-6 sm:flex-row sm:items-end sm:justify-between">
+          <h2 className="text-[1.55rem] font-extrabold leading-none tracking-tight text-ff-ink sm:text-[2.25rem] lg:text-[2.5rem]">
             Today&apos;s trends
           </h2>
           <ViewMore href={viewAllHref} />

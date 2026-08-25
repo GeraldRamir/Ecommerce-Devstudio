@@ -86,17 +86,17 @@ export function BrandMarquee() {
       <p className="mb-5 text-center text-[10px] font-semibold uppercase tracking-[0.22em] text-ff-muted">
         Carried labels
       </p>
-      <div className="ff-marquee-fade-light relative h-12 overflow-hidden py-1 sm:h-14">
-        <Marquee slow className="flex h-12 items-center py-0 sm:h-14">
+      <div className="ff-marquee-fade-light relative h-10 overflow-hidden py-1 sm:h-12 md:h-14">
+        <Marquee slow className="flex h-10 items-center py-0 sm:h-12 md:h-14">
           {FASHION_BRANDS.map((brand) => {
             const Logo = LOGO_MAP[brand.id];
             return (
               <span
                 key={brand.id}
-                className="mx-10 inline-flex h-12 shrink-0 items-center justify-center text-ff-ink sm:mx-14 sm:h-14"
+                className="mx-6 inline-flex h-10 shrink-0 items-center justify-center text-ff-ink sm:mx-10 sm:h-12 md:mx-14 md:h-14"
                 aria-label={brand.label}
               >
-                <span className="inline-flex origin-center scale-[1.55] sm:scale-[1.7]">
+                <span className="inline-flex origin-center scale-[1.25] sm:scale-[1.55] md:scale-[1.7]">
                   {Logo ? <Logo /> : <span className="text-xl font-black">{brand.label}</span>}
                 </span>
               </span>
